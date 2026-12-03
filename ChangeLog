@@ -1,3 +1,9 @@
+2026.12.03, v5.11.2
+
+feature:
+- 048c7af flatlint: add-missing-comma: )' -> ),'
+- 0d8c632 flatlint: simplify
+
 2026.11.26, v5.11.1
 
 feature:
