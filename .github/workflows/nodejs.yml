@@ -38,6 +38,8 @@ jobs:
           key: ningen-model-${{ runner.os }}-${{ hashFiles('node_modules/ningen/lib/model/ensure-model.js') }}
       - name: Lint AI
         run: redrun fix:lint:ai
+      - name: Lint AI
+        uses: coderaiser/ningen@v1
       - name: Lint
         run: redrun fix:lint
       - name: Typos
