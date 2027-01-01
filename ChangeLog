@@ -1,3 +1,12 @@
+2027.01.01, v5.11.5
+
+fix:
+- 95c3f26 flatlint: add-missing-round-brace: string in generic: exclude
+
+feature:
+- aed2e90 flatlint: eslint-plugin-putout v32.3.4
+- 7d6442a flatlint: @putout/test v16.1.0
+
 2026.12.05, v5.11.4
 
 feature:
