@@ -71,7 +71,7 @@
   "devDependencies": {
     "@putout/test": "^16.1.0",
     "eslint": "^10.0.0",
-    "eslint-plugin-putout": "^31.0.0",
+    "eslint-plugin-putout": "^32.3.4",
     "madrun": "^13.0.0",
     "mock-require": "^3.0.3",
     "ningen": "^1.0.4",
